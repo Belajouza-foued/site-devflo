@@ -1,10 +1,9 @@
 /* =========================================================
    PROJECTS
 ========================================================= */
-
 .projects-carousel {
   padding: 110px 0;
-  background: var(--cream);
+  background: var(--sand);
   border-bottom: 1px solid var(--line);
   overflow: hidden;
 }
@@ -154,7 +153,7 @@
 ========================================================= */
 
 .project-card__content {
-  padding: 25px 38px 30px;
+  padding: 5px 30px 30px;
 }
 
 .project-card__number {
@@ -255,7 +254,7 @@
   border: 1px solid var(--line);
   border-radius: 50%;
 
-  background: var(--teal-light);
+  background: var(--teal);
   color: var(--cream);
 
   font-size: 30px;
@@ -281,10 +280,12 @@
 
 .projects-carousel__arrow--prev {
   left: 5px;
-}
+  padding: 10px 10px 15px;
+  }
 
 .projects-carousel__arrow--next {
   right: 5px;
+   padding: 10px 10px 15px;
 }
 
 
@@ -449,7 +450,7 @@
   /* CONTENT */
 
   .project-card__content {
-    padding: 18px 17px 22px;
+    padding: 0px 15px 20px !important;
   }
 
   .project-card__number {
@@ -573,8 +574,8 @@
 
 
   .project-card__screen {
-    min-height: 170px;
-    max-height: 240px;
+    min-height: 140px;
+    
   }
 
   .img-cap {
