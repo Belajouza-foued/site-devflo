@@ -19,9 +19,9 @@ export interface SiteConfig {
 export const siteConfig: SiteConfig = {
   brand: "DevFlo",
   tagline: "Création de sites web modernes et professionnels",
-  phone: "+216 23 782 889",
-  phoneHref: "tel:+21623782889",
-  whatsappHref: "https://wa.me/21623782889",
+  phone: "+216 93 244 860",
+  phoneHref: "tel:+21693244860",
+  whatsappHref: "https://wa.me/21693244860",
   email: "site@devflo.pro",
   location: "Tunisie",
   nav: [

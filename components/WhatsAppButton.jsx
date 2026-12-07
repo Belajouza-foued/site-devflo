@@ -1,7 +1,7 @@
 "use client";
 
 export default function WhatsAppButton() {
-  const phoneNumber = "21623782889";
+  const phoneNumber = "21693244860";
 
   const message = encodeURIComponent(
     "Bonjour DEVFLO, je souhaite avoir des informations concernant la création d'un site web."
