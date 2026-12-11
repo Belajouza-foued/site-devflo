@@ -6,71 +6,82 @@ import { useLanguage } from "../context/LanguageContext";
 const ACTIVITIES = {
   fr: [
     {
+      icon: "fa-heart-pulse",
+      title: "Cliniques & centres médicaux",
+      text: "Présentez vos spécialités, vos prestations médicales et vos services aux patients.",
+      accent: "primary",
+    },
+    {
+      icon: "fa-plane",
+      title: "Agences de voyage & tourisme",
+      text: "Mettez en valeur vos destinations, circuits touristiques et offres de voyage.",
+      accent: "violet",
+    },
+    {
+      icon: "fa-car",
+      title: "Automobile",
+      text: "Présentez vos véhicules, pièces détachées, services et offres commerciales.",
+      accent: "primary",
+    },
+    {
+      icon: "fa-graduation-cap",
+      title: "Formation & éducation",
+      text: "Présentez vos formations, programmes, cours et modalités d'inscription.",
+      accent: "violet",
+    },
+    {
       icon: "fa-building",
-      title: "Entreprises",
-      text: "Présentez votre société, vos services, vos réalisations et vos coordonnées.",
+      title: "Immobilier & construction",
+      text: "Valorisez vos biens, projets immobiliers, réalisations et services.",
       accent: "primary",
     },
     {
-      icon: "fa-bed",
-      title: "Hôtels & maisons d'hôtes",
-      text: "Chambres, services, photos, tarifs et informations de contact.",
+      icon: "fa-industry",
+      title: "Industrie & export",
+      text: "Présentez votre entreprise, vos produits, vos activités et vos marchés.",
       accent: "violet",
-    },
-    {
-      icon: "fa-store",
-      title: "Commerces",
-      text: "Un catalogue en ligne pour que vos clients découvrent vos produits.",
-      accent: "primary",
-    },
-    {
-      icon: "fa-utensils",
-      title: "Restaurants",
-      text: "Menu, galerie photos, localisation, horaires et contact.",
-      accent: "violet",
-    },
-    {
-      icon: "fa-briefcase",
-      title: "Professionnels & indépendants",
-      text: "Une présence professionnelle pour développer votre activité.",
-      accent: "primary",
     },
   ],
 
   en: [
     {
+      icon: "fa-heart-pulse",
+      title: "Clinics & Medical Centers",
+      text: "Showcase your medical specialties, treatments and patient services.",
+      accent: "primary",
+    },
+    {
+      icon: "fa-plane",
+      title: "Travel & Tourism Agencies",
+      text: "Highlight your destinations, tour packages and travel offers.",
+      accent: "violet",
+    },
+    {
+      icon: "fa-car",
+      title: "Automotive Businesses",
+      text: "Present your vehicles, spare parts, services and commercial offers.",
+      accent: "primary",
+    },
+    {
+      icon: "fa-graduation-cap",
+      title: "Education & Training",
+      text: "Showcase your courses, training programs and enrollment options.",
+      accent: "violet",
+    },
+    {
       icon: "fa-building",
-      title: "Businesses",
-      text: "Present your company, services, projects and contact details.",
+      title: "Real Estate & Construction",
+      text: "Highlight your properties, real estate projects and services.",
       accent: "primary",
     },
     {
-      icon: "fa-bed",
-      title: "Hotels & guesthouses",
-      text: "Rooms, services, photos, prices and contact information.",
+      icon: "fa-industry",
+      title: "Industry & Export",
+      text: "Present your company, products, business activities and target markets.",
       accent: "violet",
-    },
-    {
-      icon: "fa-store",
-      title: "Shops",
-      text: "An online catalog where your customers can discover your products.",
-      accent: "primary",
-    },
-    {
-      icon: "fa-utensils",
-      title: "Restaurants",
-      text: "Menu, photo gallery, location, opening hours and contact details.",
-      accent: "violet",
-    },
-    {
-      icon: "fa-briefcase",
-      title: "Professionals & freelancers",
-      text: "A professional online presence to help develop your business.",
-      accent: "primary",
     },
   ],
 };
-
 function Activities() {
   const { language } = useLanguage();
 

@@ -35,6 +35,16 @@ const projects = [
     technologies: ["React", "JavaScript", "Next"],
     url: "https://test-seafield.vercel.app/",
   },
+    {
+    title: "Glomed Group",
+    description: {
+      fr: "Site web dédié au tourisme médical en Tunisie, avec présentation des spécialités médicales, des services d'accompagnement et de coordination des séjours médicaux pour les patients internationaux.",
+      en: "Professional website dedicated to medical tourism in Tunisia, featuring medical specialties, patient support services, and the coordination of medical stays for international patients.",
+    },
+    image: "/images/dev-sej.png",
+technologies: ["Next.js", "React", "JavaScript", "Bootstrap", "Resend"],
+    url: "https://glomed-medical.vercel.app/",
+  },
 
   {
     title: "SPA",
