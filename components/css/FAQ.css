@@ -185,12 +185,12 @@
 ===================================================== */
 
 .faq-title {
-  margin: 0 0 12px;
+  
 
   color: var(--navy);
 
   font-family: "Fraunces", serif;
-  font-size: clamp(28px, 3vw, 38px);
+  font-size: 24px;
   font-weight: 700;
   line-height: 1.12;
   letter-spacing: -0.8px;
@@ -256,11 +256,11 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 18px;
+  gap: 15px;
 
   width: 100%;
 
-  padding: 17px 18px;
+  padding: 10px 18px;
 
   border: 0;
   background: transparent;
@@ -366,10 +366,10 @@
 
   width: 100%;
 
-  min-height: 52px;
+  min-height: 34px;
 
   margin-top: 20px;
-  padding: 14px 24px;
+  padding: 10px 18px;
 
   border: 0;
   border-radius: 10px;
@@ -470,7 +470,12 @@
 ===================================================== */
 
 @media (max-width: 768px) {
-
+.faq-title {
+  font-size: 18px !important;
+}
+.faq-intro {
+  font-size: 12px !important;
+}
   .faq-section {
     padding: 75px 0;
   }
@@ -507,7 +512,7 @@
   }
 
   .faq-title {
-    font-size: 30px;
+    font-size: 24px;
   }
 
   .faq-intro {

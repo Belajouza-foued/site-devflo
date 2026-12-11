@@ -8,8 +8,8 @@ const projects = [
   {
     title: "RIMAG Export",
     description: {
-      fr: "Site web professionnel pour une entreprise tunisienne spécialisée dans l’exportation de produits alimentaires.",
-      en: "Professional website for a Tunisian company specialized in food product exports.",
+fr: "Site web professionnel pour une entreprise tunisienne spécialisée dans l’exportation de produits alimentaires et industriels.",
+en: "Professional website for a Tunisian company specializing in the export of food and industrial products.",
     },
     image: "/images/projet-rimag.png",
     technologies: ["Next.js", "React", "TypeScript"],
@@ -18,8 +18,8 @@ const projects = [
   {
     title: "Farjallah Auto",
     description: {
-      fr: "Plateforme web pour la vente de pièces automobiles, avec catalogue et recherche de produits.",
-      en: "Web platform for selling auto parts, with a product catalog and search functionality.",
+fr: "Site web professionnel pour une entreprise spécialisée dans la vente de pièces automobiles et de fournitures mécaniques.",
+en: "Professional website for a company specializing in the sale of automotive parts and mechanical supplies.",
     },
     image: "/images/projet-farjalah.png",
     technologies: ["React", "Node.js", "Express", "MongoDB"],
@@ -38,8 +38,8 @@ const projects = [
     {
     title: "Glomed Group",
     description: {
-      fr: "Site web dédié au tourisme médical en Tunisie, avec présentation des spécialités médicales, des services d'accompagnement et de coordination des séjours médicaux pour les patients internationaux.",
-      en: "Professional website dedicated to medical tourism in Tunisia, featuring medical specialties, patient support services, and the coordination of medical stays for international patients.",
+      fr: "Site web dédié au tourisme médical en Tunisie, avec présentation des spécialités médicales, des services d'accompagnement.",
+      en: "Professional website dedicated to medical tourism in Tunisia, featuring medical specialties.",
     },
     image: "/images/dev-sej.png",
 technologies: ["Next.js", "React", "JavaScript", "Bootstrap", "Resend"],
@@ -48,10 +48,10 @@ technologies: ["Next.js", "React", "JavaScript", "Bootstrap", "Resend"],
 
   {
     title: "SPA",
-    description: {
-      fr: "Site web élégant pour un espace de bien-être et de soins, avec une présentation claire des services proposés.",
-      en: "Elegant website for a wellness and care space, with a clear presentation of its services.",
-    },
+   description: {
+  fr: "Site web professionnel pour un centre de bien-être proposant des soins, des massages et des services de relaxation.",
+  en: "Professional website for a wellness center offering treatments, massages and relaxation services.",
+},
     image: "/images/site-spa-1.png",
     technologies: ["React", "JavaScript", "CSS"],
     url: "https://spa-massage-steel.vercel.app/",

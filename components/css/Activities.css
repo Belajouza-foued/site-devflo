@@ -282,8 +282,8 @@
   }
 
   .activities__title {
-    font-size: 15px;
-    line-height: 1.4;
+    font-size: 11px !important;
+    line-height: 1.2;
   }
 
   .activities__text {

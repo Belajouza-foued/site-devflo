@@ -24,10 +24,10 @@
 
 .services .section-lead {
   max-width: 620px;
-  margin: 15px 0 0;
+  margin: 5px 0 0;
   color: rgba(22, 33, 31, 0.68);
   font-size: 15px;
-  line-height: 1.75;
+  line-height: 1.5;
 }
 
 /* =========================================
@@ -35,7 +35,7 @@
 ========================================= */
 
 .services__list {
-  margin-top: 55px;
+  margin-top: 25px !important;
   border-top: 1px solid var(--line);
 }
 
@@ -49,12 +49,12 @@
 
 .services__row {
   position: relative;
-
+margin-top: 10px;
   display: flex;
   align-items: flex-start;
   gap: 18px;
 
-  min-height: 120px;
+  min-height: 10px;
   padding: 28px 10px 28px 0;
 
   transition:
@@ -225,7 +225,7 @@
 
   .services .section-lead {
     margin-top: 12px;
-    font-size: 14px;
+      font-size: 14px;
     line-height: 1.7;
   }
 
@@ -240,9 +240,9 @@
   .services__row {
     min-height: auto;
 
-    gap: 14px;
+    gap: 5px;
 
-    padding: 22px 4px 22px 0;
+    padding: 18px 4px 18px 0;
   }
 
   .services__item:hover .services__row {

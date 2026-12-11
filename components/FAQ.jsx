@@ -22,17 +22,7 @@ const faqs = {
       answer:
         "Oui. Chaque site est conçu en responsive design afin de fonctionner correctement sur ordinateur, tablette et smartphone.",
     },
-    {
-      question: "Quelles technologies utilisez-vous ?",
-      answer:
-        "Selon le projet, j'utilise notamment React, Next.js, Bootstrap, Tailwind CSS et Node.js. La technologie est choisie en fonction des besoins et des fonctionnalités du projet.",
-    },
-    {
-      question: "Combien coûte la création d'un site web ?",
-      answer:
-        "Le prix dépend du type de site, du nombre de pages, du design et des fonctionnalités souhaitées. Après avoir défini vos besoins, je peux vous proposer un devis adapté à votre projet.",
-    },
-    {
+         {
       question: "Combien de temps faut-il pour créer un site ?",
       answer:
         "La durée dépend de la taille et de la complexité du projet. Un site vitrine simple peut être réalisé plus rapidement qu'un site e-commerce ou qu'un projet avec des fonctionnalités spécifiques.",
@@ -65,16 +55,8 @@ const faqs = {
       answer:
         "Yes. Every website is designed with responsive design to work properly on computers, tablets and smartphones.",
     },
-    {
-      question: "Which technologies do you use?",
-      answer:
-        "Depending on the project, I mainly use React, Next.js, Bootstrap, Tailwind CSS and Node.js. The technology is selected according to the project's needs and features.",
-    },
-    {
-      question: "How much does it cost to create a website?",
-      answer:
-        "The price depends on the type of website, number of pages, design and requested features. After defining your needs, I can provide a quote adapted to your project.",
-    },
+    
+   
     {
       question: "How long does it take to create a website?",
       answer:
@@ -106,8 +88,8 @@ export default function FAQ() {
 
       eyebrow: "CRÉATION DE SITE WEB",
 
-      titleLine1: "Des questions",
-      titleLine2: "sur votre projet ?",
+      titleLine1: "Des questions sur votre projet?",
+   
 
       intro:
         "Voici les réponses aux questions les plus fréquentes concernant la création d'un site web professionnel.",
@@ -179,9 +161,7 @@ export default function FAQ() {
 
             <h2 className="faq-title">
               {t.titleLine1}
-              <br />
-              {t.titleLine2}
-            </h2>
+                        </h2>
 
             <p className="faq-intro">
               {t.intro}
